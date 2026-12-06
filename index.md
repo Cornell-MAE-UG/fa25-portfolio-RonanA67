@@ -10,3 +10,5 @@ title: Ronan Alo
 My name is Ronan Andrew Alo! I am a student in mechanical engineering and computer science in the Mechanical and Aerospace Engineering School of Cornell University.
 
 Take a look at my LinkedIn!:https://www.linkedin.com/in/ronanandrewalo
+
+{: .home-photo}
