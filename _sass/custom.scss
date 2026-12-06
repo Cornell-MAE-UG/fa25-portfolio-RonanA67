@@ -138,9 +138,14 @@ footer {
   margin: auto;
 }
 
+.gallery-container {
+  margin: 0 auto;
+}
+
 .project-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  justify-content: center;
   gap: 20px;
   padding: 20px;
   margin: 0 auto;
@@ -148,22 +153,18 @@ footer {
 }
 
 .gallery-item {
-  overflow: hidden;
   text-align: center;
   transition: transform 0.3s ease;
-  max-width: 250px; 
-  max-height: 300px; 
 }
 
 .gallery-item img {
   width: 100%;
-  height: 85%;
+  aspect-ratio: 1;
   display: block;
   object-fit: cover;
   object-position: center;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-
 }
 
 .gallery-item p {
@@ -198,6 +199,17 @@ footer {
 .back-arrow:hover {
   color: #3a3f58; 
   transform: translateX(-4px);
+}
+
+.container-wide {
+  max-width: 1120px;
+}
+
+.home-photo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
 

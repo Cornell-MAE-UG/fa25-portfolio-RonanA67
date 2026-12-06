@@ -1,6 +1,7 @@
 ---
 layout: default
-title: <Your Name> - Portfolio
+title: "Ronan Alo’s Portfolio | Projects"
+wide_content: true
 permalink: /projects/
 ---
 
